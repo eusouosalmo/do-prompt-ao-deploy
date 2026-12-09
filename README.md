@@ -3,3 +3,12 @@
 Workshop em que a turma constrói uma aplicação do zero com agentes de IA.
 
 **Antes do workshop:** [o que instalar](pre-requisitos.md).
+
+## Para estudar
+
+As [referências](referencias.md) aprofundam cada tema do workshop. Dá para estudar com o seu próprio agente: clone o repositório, abra o agente na pasta e pergunte. Por exemplo: "me explica o que é context engineering usando as referências".
+
+```
+gh repo clone eusouosalmo/desenvolvimento-agentico
+cd desenvolvimento-agentico
+```
