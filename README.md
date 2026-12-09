@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icon.png" width="128" alt="Ícone do workshop: um prompt de terminal ligado a três agentes">
+</p>
+
 # Desenvolvimento agêntico na prática
 
 Workshop em que a turma constrói uma aplicação do zero com agentes de IA.
