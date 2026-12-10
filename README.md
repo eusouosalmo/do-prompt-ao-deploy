@@ -4,7 +4,7 @@
 
 # Do Prompt ao Deploy
 
-**Desenvolvimento agêntico na prática.** Workshop em que a turma constrói uma aplicação do zero com agentes de IA e publica na internet.
+**Desenvolvimento agêntico na prática.** Workshop da Cadeia Criativa de Sobral em que a turma constrói uma aplicação do zero com agentes de IA e publica na internet.
 
 **Antes do workshop:** [o que instalar](pre-requisitos.md).
 
