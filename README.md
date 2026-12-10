@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" width="128" alt="Ícone do workshop: um prompt de terminal ligado a três agentes">
+  <img src="assets/icon.png" width="128" alt="Ícone do workshop: um eclipse cuja coroa é feita de agentes conectados, com um prompt de terminal no centro">
 </p>
 
 # Do Prompt ao Deploy
