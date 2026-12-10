@@ -1,4 +1,4 @@
-# desenvolvimento-agentico
+# do-prompt-ao-deploy
 
 Material público de um workshop de desenvolvimento com agentes de IA. É conteúdo, não código. Responda sempre em português do Brasil.
 
