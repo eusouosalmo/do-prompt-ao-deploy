@@ -70,6 +70,8 @@ Escolha **um**. Se você já usa um deles, fique com ele. A demonstração do wo
 
 Depois de instalar, feche e abra o terminal, abra o agente uma vez e faça login: `claude`, `codex`, `agy` ou `opencode`.
 
+**No Windows, apareceu "não é reconhecido" logo depois de instalar?** Feche todos os terminais e abra de novo: o terminal só enxerga programas novos quando é aberto depois da instalação. Se continuar, reinicie o Windows.
+
 **Sem plano pago?** Use o Antigravity ou o opencode. A cota gratuita deles não é publicada e pode acabar antes do fim do workshop. Alguns modelos gratuitos do opencode usam o que você digita para treinar: não coloque dados do trabalho nem dados pessoais.
 
 O Gemini CLI deixou de funcionar com contas gratuitas em junho de 2026. Quem não paga deve usar o Antigravity no lugar.
@@ -80,9 +82,12 @@ Rode no terminal e mande o print:
 
 ```
 git --version
+git config --global user.name
+git config --global user.email
 gh auth status
 node -v
 npm -v
+npx skills@latest --help
 ```
 
 E a versão do seu agente, um destes:
@@ -94,7 +99,7 @@ agy --version
 opencode --version
 ```
 
-Cada comando precisa responder com um número de versão (o `gh auth status` responde com a sua conta). Se algum der "command not found" ou "não é reconhecido", avise.
+Cada comando precisa responder com um número de versão, com estas exceções: os dois `git config` mostram o seu nome e o seu e-mail (se não aparecer nada, volte ao [passo 1](#1-git)); o `gh auth status` mostra a sua conta; e o `npx skills` mostra a ajuda da ferramenta de skills (na primeira vez ele pergunta se pode baixar: responda `y`). Se algum der "command not found" ou "não é reconhecido", avise.
 
 As skills que vamos usar, a gente instala junto no workshop.
 
@@ -110,4 +115,4 @@ Para instalar, abra o PowerShell como administrador, rode `wsl --install` e rein
 
 ---
 
-Links conferidos em 09/12/2026.
+Links conferidos em 09/12/2026. Teste do fim revisado em 18/12/2026, depois da primeira turma.
